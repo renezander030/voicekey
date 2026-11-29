@@ -1,7 +1,12 @@
-<img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/voicekey-icon.png" width="64" height="64" alt="VoiceKey app icon">
+<p><img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/voicekey-icon-monochrome.png" width="64" height="64" alt="VoiceKey waveform">&nbsp; <img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/voicekey-vi-monochrome.png" width="64" height="64" alt="VoiceKey VI mark"></p>
 
 # VoiceKey
-Offline Android dictation in English and German, with optional VI draft rewrites.
+
+Free, offline Android dictation in English and German. Tap the floating microphone, speak, and paste into the field you're typing in.
+
+[Add with Obtainium](#install-with-obtainium) · [Download the APK](https://github.com/renezander030/voicekey/releases/latest)
+
+Android 13 or newer · ARM64 · 16 MB APK · One-time speech model download
 
 ## Install with Obtainium
 
@@ -9,11 +14,15 @@ Offline Android dictation in English and German, with optional VI draft rewrites
 2. Tap [Add VoiceKey to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2Frenezander030%2Fvoicekey), then tap **Add**. You can also open Obtainium, tap **Add App**, and paste `https://github.com/renezander030/voicekey`.
 3. Open **VoiceKey** in Obtainium and tap **Install**. If Android asks, allow Obtainium to install apps.
 
-Obtainium can then download future updates from this repository. For a manual install, the signed APK is on the [releases page](https://github.com/renezander030/voicekey/releases/latest).
+After installation, open VoiceKey to download a speech model, grant microphone access, and enable the VoiceKey accessibility service. Obtainium can then download future updates.
+
+## Screenshots
+
+| Google Messages | Sample group chat |
+| --- | --- |
+| [<img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/messages-vi.png" width="225" alt="VoiceKey’s floating Cancel, Finish, and VI buttons over an unsent draft in Google Messages">](https://github.com/renezander030/voicekey/releases/download/v1.1.0/messages-vi.png) | [<img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/after-hours-vi.png" width="225" alt="VoiceKey’s floating controls over an unsent sample group chat draft">](https://github.com/renezander030/voicekey/releases/download/v1.1.0/after-hours-vi.png) |
 
 ## GTA VI-inspired replies
-
-<img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/voicekey-vi.png" width="44" height="44" alt="VoiceKey VI button">
 
 The optional **VI** button restyles short outgoing drafts in a dry, direct tone inspired by [Jason Duval](https://www.rockstargames.com/VI/only-in-leonida/jason).
 
