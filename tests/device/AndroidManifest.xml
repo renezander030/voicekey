@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.renezander.voicekey.tests">
+    <application android:testOnly="true" android:label="VoiceKey verification">
+        <activity android:name="com.renezander.voicekey.FixtureActivity" android:exported="true"/>
+    </application>
+    <instrumentation android:name="com.renezander.voicekey.DeviceCheck"
+        android:targetPackage="com.renezander.voicekey" android:label="VoiceKey verification"/>
+</manifest>

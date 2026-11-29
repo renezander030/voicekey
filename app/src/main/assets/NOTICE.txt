@@ -1,0 +1,25 @@
+VoiceKey
+NVIDIA Parakeet TDT 0.6B v3
+Copyright NVIDIA. Licensed under CC BY 4.0.
+https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+https://creativecommons.org/licenses/by/4.0/
+
+The downloadable model was exported to ONNX and quantized to int8 by the sherpa-onnx project.
+https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.3/scripts/nemo/parakeet-tdt-0.6b-v3
+
+sherpa-onnx 2.0.3 and Kotlin 2.4.0 are
+distributed under Apache 2.0.
+ONNX Runtime is distributed under the MIT license. Third-party terms accompany this build.
+
+Optional Whisper speech models (Tiny, Base and English-only variants)
+Copyright OpenAI. Models are distributed under the MIT license.
+https://github.com/openai/whisper/blob/main/LICENSE
+The downloadable models were exported to ONNX and quantized by the sherpa-onnx project.
+
+Offline proofreading word lists:
+German word list · Markus Enzenberger and contributors, CC0 1.0
+https://github.com/enz/german-wordlist/tree/1071d87d9535b57b80ec076c699f2578a28ee9dc
+English word list · dictionary-en 4.0.0 (MIT and BSD)
+https://www.npmjs.com/package/dictionary-en/v/4.0.0
+
+VoiceKey indexes lowercase words and capitalization variants from these word lists.

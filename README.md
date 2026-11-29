@@ -25,7 +25,3 @@ After installation, open VoiceKey to download a speech model, grant microphone a
 ## Grand Theft Auto VI-inspired replies
 
 The optional **VI** button restyles short outgoing drafts in a dry, direct tone inspired by [Jason Duval](https://www.rockstargames.com/VI/only-in-leonida/jason).
-
-## Source files
-
-[Download the VoiceKey 1.1.0 source archive](https://github.com/renezander030/voicekey/releases/download/v1.1.0/VoiceKey-1.1.0-source.tar.gz) with build instructions and tests.

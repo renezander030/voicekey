@@ -1,0 +1,14 @@
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false"><trust-anchors /></base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain>hooks.renezander.com</domain>
+        <trust-anchors><certificates src="system"/></trust-anchors>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain>huggingface.co</domain>
+        <domain includeSubdomains="true">cdn.hf.co</domain>
+        <domain>cas-bridge.xethub.hf.co</domain>
+        <domain>cdn-lfs.hf.co</domain>
+        <trust-anchors><certificates src="system"/></trust-anchors>
+    </domain-config>
+</network-security-config>

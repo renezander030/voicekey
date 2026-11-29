@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">VoiceKey</string>
+    <string name="access_description">Shows the VoiceKey microphone over editable fields and inserts approved dictation into the field you selected. Audio and transcripts are processed on this device.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#4DE2BD</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#11191D</item>
+        <item name="android:navigationBarColor">#11191D</item>
+    </style>
+    <style name="MicrophoneTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
