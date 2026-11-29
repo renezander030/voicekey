@@ -2,7 +2,7 @@
 
 # VoiceKey
 
-Free, offline Android dictation in English and German. Tap the floating microphone, speak, and paste into the field you're typing in.
+Grand Theft Auto VI (GTA 6) meets offline Android dictation. VoiceKey is free and recognizes English and German. Tap the floating microphone to dictate into any compatible text field, or tap **VI** for a short rewrite inspired by Jason Duval.
 
 [Add with Obtainium](#install-with-obtainium) · [Download the APK](https://github.com/renezander030/voicekey/releases/latest)
 
@@ -22,7 +22,7 @@ After installation, open VoiceKey to download a speech model, grant microphone a
 | --- | --- |
 | [<img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/messages-vi.png" width="225" alt="VoiceKey’s floating Cancel, Finish, and VI buttons over an unsent draft in Google Messages">](https://github.com/renezander030/voicekey/releases/download/v1.1.0/messages-vi.png) | [<img src="https://github.com/renezander030/voicekey/releases/download/v1.1.0/after-hours-vi.png" width="225" alt="VoiceKey’s floating controls over an unsent sample group chat draft">](https://github.com/renezander030/voicekey/releases/download/v1.1.0/after-hours-vi.png) |
 
-## GTA VI-inspired replies
+## Grand Theft Auto VI-inspired replies
 
 The optional **VI** button restyles short outgoing drafts in a dry, direct tone inspired by [Jason Duval](https://www.rockstargames.com/VI/only-in-leonida/jason).
 
