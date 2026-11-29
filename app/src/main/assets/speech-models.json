@@ -1,0 +1,137 @@
+[
+  {
+    "id": "parakeet-v3-int8",
+    "title": "NVIDIA Parakeet TDT v3",
+    "languages": "English, German and other European languages",
+    "language": "",
+    "kind": "parakeet",
+    "repository": "csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8",
+    "revision": "ed5d745623472f97cfc2e6c2916ee248798fc5a8",
+    "files": [
+      {
+        "name": "decoder.int8.onnx",
+        "bytes": 11845274,
+        "sha256": "0222a86147299d4dee90edf95b6d13827edb42ad8b7c9cf0b2582f030937c0b5"
+      },
+      {
+        "name": "encoder.int8.onnx",
+        "bytes": 652282294,
+        "sha256": "1afbe69c1ffdabee94755f42e4daf1d93549131a3da11356bda84fcef0f2c479"
+      },
+      {
+        "name": "joiner.int8.onnx",
+        "bytes": 6355277,
+        "sha256": "cbd02f3696e9944970111fb439d9c3fd365a80374565f13f2b9c7007d253fc98"
+      },
+      {
+        "name": "tokens.txt",
+        "bytes": 93939,
+        "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d"
+      }
+    ]
+  },
+  {
+    "id": "whisper-tiny-en",
+    "title": "Whisper Tiny.en",
+    "languages": "English only",
+    "language": "en",
+    "kind": "whisper",
+    "repository": "csukuangfj/sherpa-onnx-whisper-tiny.en",
+    "revision": "d026532c022fa99fd789d6b32446a1df7b6bfc43",
+    "files": [
+      {
+        "name": "tiny.en-decoder.int8.onnx",
+        "bytes": 89853865,
+        "sha256": "06c0e6ff6348d427e51839219d1c886c18cfdf411e629e33f5e1679bff9c1527"
+      },
+      {
+        "name": "tiny.en-encoder.int8.onnx",
+        "bytes": 12937772,
+        "sha256": "0ce578b827c94a961aacb8fa14b02f096504b337e5c94be37c36238cbe3e8bc6"
+      },
+      {
+        "name": "tiny.en-tokens.txt",
+        "bytes": 835554,
+        "sha256": "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930"
+      }
+    ]
+  },
+  {
+    "id": "whisper-base-en",
+    "title": "Whisper Base.en",
+    "languages": "English only",
+    "language": "en",
+    "kind": "whisper",
+    "repository": "csukuangfj/sherpa-onnx-whisper-base.en",
+    "revision": "59eea950fc76df2453efb57e6c0fd334548e8ffe",
+    "files": [
+      {
+        "name": "base.en-decoder.int8.onnx",
+        "bytes": 130669978,
+        "sha256": "f7162ad6db2dbef16cfaeaa7f945b9d7dd9c1b8d472f6aca82f2273d185e4d41"
+      },
+      {
+        "name": "base.en-encoder.int8.onnx",
+        "bytes": 29120534,
+        "sha256": "ef6b936f4c9b1d90a3b68634b60c4ed8576b26172b33c2535ec0e933c9edb823"
+      },
+      {
+        "name": "base.en-tokens.txt",
+        "bytes": 835554,
+        "sha256": "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930"
+      }
+    ]
+  },
+  {
+    "id": "whisper-tiny",
+    "title": "Whisper Tiny",
+    "languages": "Multilingual, including English and German",
+    "language": "",
+    "kind": "whisper",
+    "repository": "csukuangfj/sherpa-onnx-whisper-tiny",
+    "revision": "65176e2deb88badc814a94058666cadccc29b61c",
+    "files": [
+      {
+        "name": "tiny-decoder.int8.onnx",
+        "bytes": 89855401,
+        "sha256": "d2fece8dd42771f1df975c6c0445770d0c292bf7547c2cae04a6c0cc57540925"
+      },
+      {
+        "name": "tiny-encoder.int8.onnx",
+        "bytes": 12937772,
+        "sha256": "d24fb083ae3b1041fc24e97971d60e280c9342201fbb67b0ab428a8b4a51a434"
+      },
+      {
+        "name": "tiny-tokens.txt",
+        "bytes": 816730,
+        "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
+      }
+    ]
+  },
+  {
+    "id": "whisper-base",
+    "title": "Whisper Base",
+    "languages": "Multilingual, including English and German",
+    "language": "",
+    "kind": "whisper",
+    "repository": "csukuangfj/sherpa-onnx-whisper-base",
+    "revision": "bb53ee204431c90d314c1cc08d28d23e5b7927cc",
+    "files": [
+      {
+        "name": "base-decoder.int8.onnx",
+        "bytes": 130672026,
+        "sha256": "9759d217388a01b3a4c7c15533201067b48ae819c4daafc8624e64b9409dc02d"
+      },
+      {
+        "name": "base-encoder.int8.onnx",
+        "bytes": 29120534,
+        "sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11"
+      },
+      {
+        "name": "base-tokens.txt",
+        "bytes": 816730,
+        "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
+      }
+    ]
+  }
+]
