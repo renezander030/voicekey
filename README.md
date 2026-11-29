@@ -2,7 +2,7 @@
 
 # VoiceKey
 
-Grand Theft Auto VI (GTA 6) meets offline Android dictation. VoiceKey is free and recognizes English and German. Tap the floating microphone to dictate into any compatible text field, or tap **VI** for a short rewrite inspired by Jason Duval.
+VoiceKey is a free Android dictation app with a **Grand Theft Auto VI (GTA 6)-inspired reply mode**. Dictate offline in English or German with the floating microphone, or tap **VI** to give a short draft a dry, direct tone.
 
 [Add with Obtainium](#install-with-obtainium) · [Download the APK](https://github.com/renezander030/voicekey/releases/latest)
 
